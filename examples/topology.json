@@ -1,0 +1,4 @@
+{
+  "keeper_domains": ["zone-a", "zone-b", "zone-c"],
+  "replica_domains": [["zone-a", "zone-b"], ["zone-b", "zone-c"]]
+}
